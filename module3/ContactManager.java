@@ -2,7 +2,6 @@ package module3;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-import module3.Contact;
 
 public class ContactManager {
 

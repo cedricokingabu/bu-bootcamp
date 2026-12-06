@@ -1,3 +1,4 @@
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 import java.util.ArrayList;
@@ -35,4 +36,10 @@ public class GradeAnalyzerTest {
     ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(88, 88, 88));
     assertEquals(88.0, GradeAnalyzer.calculateAverage(scores));
   }
+
+   @Test
+   void calculateAverage_handlesAll10Variables() {
+      ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(52, 96, 112, 39, 207, 99, 88, 89, 89, 89));
+      Assertions.assertEquals(96.0, GradeAnalyzer.calculateAverage(scores));
+   }
 }
